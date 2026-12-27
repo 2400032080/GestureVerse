@@ -1,0 +1,5 @@
+# GestureVerse – Application 1: Gesture Detection Camera
+opencv-python>=4.9.0
+mediapipe>=0.10.14
+numpy>=1.26.0
+websockets>=13.0
